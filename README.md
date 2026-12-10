@@ -1,3 +1,6 @@
+UI of the website, need to host through server.
+![alt text](gym1.png)
+
 
 # Python-Based Network Monitoring System
 
