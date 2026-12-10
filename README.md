@@ -1,3 +1,9 @@
+
+## Dashboard Preview
+
+![Network Monitoring Dashboard](Screenshot_of_NetworkDashboard.png)
+
+
 # Python-Based Network Monitoring System
 
 A beginner-level networking project developed using Python and Streamlit to monitor network connectivity and DNS resolution.
